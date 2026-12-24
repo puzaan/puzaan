@@ -1,26 +1,145 @@
 <h1 align="center">Hi 👋, I'm Pujan Shrestha</h1>
-<h3 align="center">A passionate Java Springboot developer</h3>
 
-- 🌱  I’m currently Exploring about Spring Boot.
-
-- 🌱I've been doing project like House Rent Management ( https://gitlab.com/puzaan/nwrxt/ ) 
-
-- 🌱 I’m currently learning **Java Springboot micro services**
-
-- 🔭 I’ve worked on a project like [Doctor Appointment](https://appointment-8ca27.web.app/) 
-
-- 👨‍💻 I’ve worked on a project like [ERP system springboot and reactjs](ERP system springboot and reactjs)
-
-- 📫 How to reach me **https://pujanportfolio.web.apps/**
-
-- 📄 Know about my experiences [worked at Inventors Academy as MERN stack developer](worked at Inventors Academy as Java Springboot developer)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/pujan-shrestha1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pujan-shrestha-818b37186" height="30" width="40" /></a>
+<p align="center">
+  <b>Backend Developer</b><br>
+  I build backend services and REST APIs with NestJS and TypeScript, and with Java and Spring Boot.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.pujanshrestha256.com.np/"><img src="https://img.shields.io/badge/Portfolio-E0234E?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/pujan-shrestha1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=puzaan&show_icons=true&locale=en&layout=compact" alt="puzaan" /></p>
+```ts
+@Injectable()
+export class PujanShrestha {
+  role = 'Mid Software Engineer';
+  company = 'Everestwalk Groups';
+  location = 'Kathmandu, Nepal';
+  experience = 'Nearly 3 years';
+
+  main = ['NestJS', 'TypeScript'];
+  also = ['Java', 'Spring Boot'];
+  data = ['PostgreSQL', 'Redis'];
+  queues = ['SQS', 'RabbitMQ'];
+  cloud = ['AWS', 'Docker'];
+}
+```
+
+## What I work on
+
+- **Notifications:** SMS, WhatsApp and email services with queues, retries and delivery tracking
+- **Payments:** Razorpay, Cashfree and Khalti integrations
+- **Search:** fuzzy text search in PostgreSQL with `pg_trgm`
+- **Real-time:** messaging with WebSockets and push notifications with Firebase Cloud Messaging
+- **Documents:** invoice and document generation, and analytics
+
+## Work projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.castin.io/">Castin.io</a></h3>
+      <p><b>Social platform</b></p>
+      <p>Microservices and REST APIs for authentication, service integration and asynchronous tasks.</p>
+      <p><code>Microservices</code> <code>PostgreSQL</code> <code>Amazon SQS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://arcternlogistics.com/">Arctern Logistics</a></h3>
+      <p><b>Logistics platform</b></p>
+      <p>REST APIs for full and less-than-truckload shipments, with caching, background jobs, PDF generation and geospatial features.</p>
+      <p><code>PostgreSQL</code> <code>Redis</code> <code>AWS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>IdeaBaazDangal</h3>
+      <p><b>Startup support platform</b></p>
+      <p>Database schema design, background jobs, email notifications and payment gateway integration.</p>
+      <p><code>PostgreSQL</code> <code>Redis</code> <code>AWS</code> <code>Razorpay</code> <code>Cashfree</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>BeyondSeed</h3>
+      <p><b>CRM platform</b></p>
+      <p>APIs for deal pipelines, stage transitions, activity tracking and compliance workflows.</p>
+      <p><code>PostgreSQL</code> <code>JWT</code> <code>AWS S3</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Yuwaran</h3>
+      <p><b>Outlet management platform</b></p>
+      <p>REST APIs for outlet operations, invoice generation, reporting and background processing.</p>
+      <p><code>PostgreSQL</code> <code>Redis</code> <code>AWS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Smart Sync Solution</h3>
+      <p><b>Accounting data sync</b></p>
+      <p>QuickBooks data synchronization, with Auth0 for authentication and authorization.</p>
+      <p><code>PostgreSQL</code> <code>QuickBooks API</code> <code>Auth0</code></p>
+    </td>
+  </tr>
+</table>
+
+## Full stack projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/puzaan/mern-ecommerce">E-commerce Web App</a></h3>
+      <p><b>Online store</b></p>
+      <p>Products, cart, orders and checkout, with JWT-protected routes.</p>
+      <p><code>React</code> <code>Redux</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://appointment-8ca27.web.app/">DocTalk</a></h3>
+      <p><b>Doctor appointment booking</b></p>
+      <p>Admin and doctor dashboards, online meetings and PDF prescriptions.</p>
+      <p><code>React</code> <code>Redux</code> <code>Material UI</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
+    </td>
+  </tr>
+</table>
+
+## Tech stack
+
+**Backend**
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?perline=8&i=nestjs,ts,nodejs,express,java,spring,hibernate&theme=dark">
+  <img src="https://skillicons.dev/icons?perline=8&i=nestjs,ts,nodejs,express,java,spring,hibernate&theme=light" alt="NestJS, TypeScript, Node.js, Express, Java, Spring Boot, Hibernate">
+</picture>
+</p>
+
+**Databases and queues**
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?perline=8&i=postgres,mysql,mongodb,redis,rabbitmq&theme=dark">
+  <img src="https://skillicons.dev/icons?perline=8&i=postgres,mysql,mongodb,redis,rabbitmq&theme=light" alt="PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ">
+</picture>
+</p>
+
+**Cloud and tools**
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?perline=8&i=aws,docker,git,postman,linux,firebase,heroku,figma&theme=dark">
+  <img src="https://skillicons.dev/icons?perline=8&i=aws,docker,git,postman,linux,firebase,heroku,figma&theme=light" alt="AWS, Docker, Git, Postman, Linux, Firebase, Heroku, Figma">
+</picture>
+</p>
+
+**Frontend**
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?perline=8&i=react,nextjs,redux,js,html,css,tailwind,bootstrap&theme=dark">
+  <img src="https://skillicons.dev/icons?perline=8&i=react,nextjs,redux,js,html,css,tailwind,bootstrap&theme=light" alt="React, Next.js, Redux, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap">
+</picture>
+</p>
+
+## Most used languages
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=puzaan&layout=compact&hide=dart,swift,kotlin,objective-c,shell&hide_title=true&bg_color=151b23&text_color=f0f6fc&border_color=3d444d&border_radius=14" alt="Chart of my most used languages on GitHub">
+</p>
